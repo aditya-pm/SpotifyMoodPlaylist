@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Playlist Generator</title>
+    <link rel="stylesheet" href="styles.css?v=3">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Spotify Playlist Generator</h1>
+            <p>Generate a playlist based on your mood!</p>
+        </header>
+
+        <main>
+            <section class="auth">
+                <button id="login-btn">Login with Spotify</button>
+            </section>
+
+            <section class="input-section">
+                <h2>Enter a mood/feeling:</h2>
+                <input type="text" id="emotion-input" placeholder="e.g. Happy, Sad, Excited">
+                <button id="generate-playlist-btn">Generate Playlist</button>
+            </section>
+
+            <section id="playlist-section" class="hidden">
+                <h2>Your Playlist:</h2>
+                <p id="playlist-message"></p>
+                <div id="playlist-links"></div>
+            </section>
+        </main>
+
+        <!-- <footer>
+            <p>Created </p>
+        </footer> -->
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

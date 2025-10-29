@@ -1,0 +1,9 @@
+Python 3.13.2
+
+1. Run the following command
+   uvicorn spotify_api:app --reload
+2. Open the following in a browser
+   http://127.0.0.1:8000/static/index.html
+3. Login with spotify
+4. Enter mood
+5. Generate playlist
